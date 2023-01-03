@@ -3,4 +3,6 @@
 
 ### Home page
 ![](https://github.com/saimoon-oman/preOwned/blob/main/screenshots_of_website/User/Homepage_1.png)
+![](https://github.com/saimoon-oman/preOwned/blob/main/screenshots_of_website/User/Homepage_2.png)
+![](https://github.com/saimoon-oman/preOwned/blob/main/screenshots_of_website/User/Homepage_3.png)
 
